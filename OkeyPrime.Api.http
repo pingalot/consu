@@ -1,0 +1,6 @@
+@OkeyPrime.Api_HostAddress = http://localhost:5166
+
+GET {{OkeyPrime.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
